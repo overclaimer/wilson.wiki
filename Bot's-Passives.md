@@ -6,3 +6,6 @@ Currently the bot only has a few interactions but based on a number generator th
 
 ## Point counter
 _Soon, but the bot will add points to your user when ever the user posts new things._
+
+## News!
+Wilson will now grab a top news headline and link it to the chat, using embeded to summarize the news from the news api. this will happen every hour since wilson boot.
